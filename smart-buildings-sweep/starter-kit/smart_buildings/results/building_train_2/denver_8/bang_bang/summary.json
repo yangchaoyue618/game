@@ -1,0 +1,19 @@
+{
+  "policy": "bang_bang",
+  "total_reward": -1842.7678742958233,
+  "total_steps": 8640,
+  "avg_reward": -0.2132833187842388,
+  "avg_occupancy": 29.337847222222223,
+  "avg_zone_temp": 293.67922537487055,
+  "productivity_weight": 0.6,
+  "energy_weight": 0.2,
+  "carbon_weight": 0.2,
+  "total_normalized_productivity_regret": -1555.0216069947928,
+  "total_normalized_energy_cost": 2294.9897411055863,
+  "total_normalized_carbon_emission": 2253.784803222865,
+  "seconds_per_step": 0.2904235828253958,
+  "n_discrete_action": 10,
+  "n_continuous_action": 199,
+  "num_zone_temp_features": 85,
+  "num_ahus": 9
+}
