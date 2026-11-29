@@ -1,0 +1,173 @@
+[
+  {
+    "file": "off_line_1.jpg",
+    "game_id": "off_line",
+    "note": "title screen, Score 17, press space to start",
+    "brief": "Stay on the green line to preserve health, collect blue healing squares, and avoid orange squares. Score is time spent on the line.",
+    "controls": "Press Space to start, and again after dying; use the arrow keys to steer. The playfield is the square in the centre of the frame.",
+    "pixel_baseline": {
+      "screen": "title",
+      "player_xy": null,
+      "line_x": null,
+      "hazards": [],
+      "pickups": [],
+      "target_xy": null,
+      "on_title": null,
+      "peach_frac": 0.508
+    }
+  },
+  {
+    "file": "off_line_2.jpg",
+    "game_id": "off_line",
+    "note": "in play, score 14, vertical line, player bar bottom, orange hazards",
+    "brief": "Stay on the green line to preserve health, collect blue healing squares, and avoid orange squares. Score is time spent on the line.",
+    "controls": "Press Space to start, and again after dying; use the arrow keys to steer. The playfield is the square in the centre of the frame.",
+    "pixel_baseline": {
+      "screen": "playing",
+      "player_xy": [
+        244,
+        525
+      ],
+      "line_x": 315,
+      "hazards": [
+        {
+          "x": 290,
+          "y": 517,
+          "n": 29,
+          "bw": 9,
+          "bh": 6,
+          "w": 9
+        },
+        {
+          "x": 264,
+          "y": 545,
+          "n": 7,
+          "bw": 5,
+          "bh": 3,
+          "w": 5
+        },
+        {
+          "x": 350,
+          "y": 512,
+          "n": 19,
+          "bw": 4,
+          "bh": 6,
+          "w": 4
+        }
+      ],
+      "pickups": [],
+      "target_xy": null,
+      "on_title": null,
+      "peach_frac": 0.606,
+      "player_cands": [
+        [
+          244,
+          525,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "file": "blarglike_1.jpg",
+    "game_id": "blarglike",
+    "note": "title screen, Press Any Key to Begin",
+    "brief": "Traverse a turn-based dungeon, gathering nutrients from flowers and batteries for power, and take the stairs down before the battery runs out. Score is the current floor number times the nutrients gathered.",
+    "controls": "Press any key to begin; use the arrow keys for one grid step per press (presses made while a step is still animating are ignored). Every move, including bumping a wall, costs battery. When the battery reaches 0 the run ends: a small line of text, '== MISSION SUCCESS == Press 'R' to restart! ==', appears at the left edge; press R to play again.",
+    "pixel_baseline": {
+      "screen": "unknown",
+      "player_xy": null,
+      "line_x": null,
+      "hazards": [],
+      "pickups": [],
+      "target_xy": null,
+      "on_title": null,
+      "peach_frac": 0.0
+    }
+  },
+  {
+    "file": "blarglike_2.jpg",
+    "game_id": "blarglike",
+    "note": "in play dungeon, HUD Battery 37/50 Floor 1 Score 1, yellow player robot, green flowers",
+    "brief": "Traverse a turn-based dungeon, gathering nutrients from flowers and batteries for power, and take the stairs down before the battery runs out. Score is the current floor number times the nutrients gathered.",
+    "controls": "Press any key to begin; use the arrow keys for one grid step per press (presses made while a step is still animating are ignored). Every move, including bumping a wall, costs battery. When the battery reaches 0 the run ends: a small line of text, '== MISSION SUCCESS == Press 'R' to restart! ==', appears at the left edge; press R to play again.",
+    "pixel_baseline": {
+      "screen": "unknown",
+      "player_xy": null,
+      "line_x": null,
+      "hazards": [],
+      "pickups": [],
+      "target_xy": null,
+      "on_title": null,
+      "peach_frac": 0.0
+    }
+  },
+  {
+    "file": "asteroid_capitalist_1.jpg",
+    "game_id": "asteroid_capitalist",
+    "note": "title screen, PLAY button",
+    "brief": "Fly home through a lawless solar system, destroying rival ships while staying alive. Score is the dollars earned from kills; maximize it.",
+    "controls": "Click Play to start. Use WASD or arrow keys to fly, move the mouse to aim, and hold the left mouse button to fire continuously (a click fires one shot). When the last life is lost the menu returns; click Play again.",
+    "pixel_baseline": {
+      "screen": "unknown",
+      "player_xy": null,
+      "line_x": null,
+      "hazards": [],
+      "pickups": [],
+      "target_xy": null,
+      "on_title": false,
+      "peach_frac": 0.0
+    }
+  },
+  {
+    "file": "asteroid_capitalist_2.jpg",
+    "game_id": "asteroid_capitalist",
+    "note": "in play space, player ship top centre, $0, red enemy ships right, asteroids",
+    "brief": "Fly home through a lawless solar system, destroying rival ships while staying alive. Score is the dollars earned from kills; maximize it.",
+    "controls": "Click Play to start. Use WASD or arrow keys to fly, move the mouse to aim, and hold the left mouse button to fire continuously (a click fires one shot). When the last life is lost the menu returns; click Play again.",
+    "pixel_baseline": {
+      "screen": "unknown",
+      "player_xy": null,
+      "line_x": null,
+      "hazards": [],
+      "pickups": [],
+      "target_xy": null,
+      "on_title": false,
+      "peach_frac": 0.0
+    }
+  },
+  {
+    "file": "cavebots_1.jpg",
+    "game_id": "cavebots",
+    "note": "title screen, PLAY/SETTINGS/CREDITS",
+    "brief": "Dig out from your Core's tunnel, build generators, turrets and bot factories, and hold off the growing mutant attacks from the east. Score is the number of whole seconds your Core survives in your best single battle: the clock starts when PLAY opens the battle, and a battle started after a defeat counts from 0 again. Destroying the mutant base wins the battle and counts as surviving the whole 10-minute episode (600 s).",
+    "controls": "Click PLAY. Left-click a block next to open ground to dig it; right-click to move the Core; hover a building spot or a factory and press Q, W, E or R to build. Arrow keys scroll. After a battle click OK, then PLAY. A pointer resting at a window edge scrolls the camera.",
+    "pixel_baseline": {
+      "screen": "unknown",
+      "player_xy": null,
+      "line_x": null,
+      "hazards": [],
+      "pickups": [],
+      "target_xy": null,
+      "on_title": null,
+      "peach_frac": 0.0
+    }
+  },
+  {
+    "file": "cavebots_2.jpg",
+    "game_id": "cavebots",
+    "note": "in play battle, tunnel, Energy 20 Iron 0 Stone 0, enemies top right on green",
+    "brief": "Dig out from your Core's tunnel, build generators, turrets and bot factories, and hold off the growing mutant attacks from the east. Score is the number of whole seconds your Core survives in your best single battle: the clock starts when PLAY opens the battle, and a battle started after a defeat counts from 0 again. Destroying the mutant base wins the battle and counts as surviving the whole 10-minute episode (600 s).",
+    "controls": "Click PLAY. Left-click a block next to open ground to dig it; right-click to move the Core; hover a building spot or a factory and press Q, W, E or R to build. Arrow keys scroll. After a battle click OK, then PLAY. A pointer resting at a window edge scrolls the camera.",
+    "pixel_baseline": {
+      "screen": "unknown",
+      "player_xy": null,
+      "line_x": null,
+      "hazards": [],
+      "pickups": [],
+      "target_xy": null,
+      "on_title": null,
+      "peach_frac": 0.0
+    }
+  }
+]
